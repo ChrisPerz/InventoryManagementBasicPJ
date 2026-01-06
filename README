@@ -1,0 +1,88 @@
+Inventory management system
+
+To complete this challenge, you will need to create a console application where users can manage product stock. Users should be able to add new products, update stock, and remove products.
+
+Some key features include:
+
+Add new products with name, price, and stock quantity.
+
+Update stock when products are sold or restocked.
+
+View all products and their stock levels.
+
+Remove products from inventory.
+
+
+Step 2: Define the project requirements and objectives
+
+Functional requirements:
+
+- Add new products with name, price, and stock quantity.
+
+- Update stock when products are sold or restocked.
+
+- View all products and their stock levels.
+
+- Remove products from inventory.
+
+- The products will be saved in a dictionary which the structure will be (productName : {price: , quantity:})
+
+- There will be methods to update, remove, and add products to the dictionary.
+
+- There will be a function to visualize in the terminal all products
+
+- The app will be a console app
+
+Non-functional requirements:
+
+- Performance:the system must allow operations of stock in less than 1 second.
+- Usability: console messages must be consistent and easy to understand.
+- Portability: the app must run in windows, linux and macOS.
+- Manteinability: The code shold be organized with functions, have loops and control structures.
+- Security: the app must not allow the user to add negative quantities in the stock.
+
+
+Project Objectives:
+
+The objective of this project is to deliver a console-based inventory management application that allows users to efficiently manage product stock by adding, updating, viewing, and removing products, while ensuring data accuracy, usability, and a foundation for future scalability. These are the specific objectives:
+
+- Enable product management: Provide a simple way for users to add, update, view, and remove products from inventory.
+- Maintain accurate stock levels: Ensure that the system correctly reflects product quantities after sales or restocking.
+- Provide visibility of inventory: Allow users to quickly see all products and their current stock levels in one place.
+- Ensure ease of use: Deliver a console-based interface that is intuitive and clear for users to interact with.
+- Support data consistency: Guarantee that product information (name, price, quantity) remains consistent and valid throughout operations.
+- Lay foundation for scalability: Create a basic structure that could later be extended (e.g., persistence to a database, reporting, or integration with other systems).
+
+
+STEP 3
+
+Task Breakdown & Code Components
+Core Tasks
+•	Add Product
+o	Variables: productName, price, quantity
+o	Data Structure: Dictionary
+o	Methods: AddProduct()
+o	Control Structures: if (check if product exists), else (add new)
+o	Loops: none (single insert)
+•	Update Stock
+o	Variables: productName, quantityChange
+o	Methods: UpdateStock()
+o	Control Structures: if (check product exists, validate quantity)
+o	Loops: none (direct update)
+•	View Products
+o	Variables: dictionary of products
+o	Methods: ViewProducts()
+o	Control Structures: none
+o	Loops: foreach loop to iterate through dictionary entries
+•	Remove Product
+•	Variables: productName
+•	Methods: RemoveProduct()
+•	Control Structures: if (check product exists)
+•	Loops: none (single removal)
+Supporting Components
+•	Class Product
+o	Attributes: Name, Price, Quantity
+o	Methods: optional getters/setters
+•	Main Program
+•	Control Structures: switch or menu loop for user input
+•	Loops: while loop to keep program running until exit
